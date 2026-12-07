@@ -26,6 +26,7 @@ export const stations: Station[] = [
     { key: "omanquran", name: "إذاعة القرآن الكريم", place: "عُمان", country: "عُمان", kind: "station", url: "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8", art: "covers/oman.webp" },
     { key: "ayat", name: "إذاعة آيات القرآن", place: "لبنان", country: "لبنان", kind: "station", url: "https://stream.zeno.fm/1fatuk10fkhvv", art: "covers/ayat.webp" },
     { key: "adwaa", name: "إذاعة أضواء القرآن", place: "المغرب", country: "المغرب", kind: "station", url: "https://stream.zeno.fm/5bxh2nh0x1zuv", art: "covers/adwaa.webp" },
+    { key: "nablus", name: "إذاعة القرآن الكريم", place: "نابلس", country: "فلسطين", kind: "station", url: "https://streaming.zaytonatube.com:8081/holyquran/holyquran/index.m3u8", art: "covers/nablus.webp" },
     { key: "hussary", name: "المصحف المرتل", place: "الحصري", country: "", kind: "tilawa", url: "https://qurango.net/radio/mahmoud_khalil_alhussary", art: "covers/hussary.webp" },
     { key: "abdulbasit", name: "عبد الباسط عبد الصمد", place: "تلاوات", country: "", kind: "tilawa", url: "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3", art: "covers/abdulbasit.webp" },
     { key: "minshawi", name: "محمد صديق المنشاوي", place: "تلاوات", country: "", kind: "tilawa", url: "https://radio.mp3islam.com/listen/minshawi/radio.mp3", art: "covers/minshawi.webp" },
