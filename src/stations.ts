@@ -19,6 +19,7 @@ export const stations: Station[] = [
     { key: "sudan", name: "إذاعة القرآن", place: "السودان", country: "السودان", kind: "station", url: "https://tijaniyyah.asuscomm.com:8000/stream/2/", art: "covers/sudan.webp" },
     { key: "rabee", name: "ربيع القلوب", place: "الأردن", country: "الأردن", kind: "station", url: "https://radio-ssl.com:8006/stream", art: "covers/rabee.webp" },
 
+    { key: "bahrain", name: "إذاعة القرآن الكريم", place: "البحرين", country: "البحرين", kind: "station", url: "https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8", art: "covers/bahrain.png" },
     { key: "qatar", name: "إذاعة القرآن الكريم", place: "قطر", country: "قطر", kind: "station", url: "https://live.kwikmotion.com/qmcquranradiolive/quranradio/playlist.m3u8", art: "covers/qatar.webp" },
     { key: "jordanquran", name: "إذاعة القرآن الكريم", place: "الأردن", country: "الأردن", kind: "station", url: "https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8", art: "covers/jordan.webp" },
     { key: "omanquran", name: "إذاعة القرآن الكريم", place: "عُمان", country: "عُمان", kind: "station", url: "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8", art: "covers/oman.webp" },
