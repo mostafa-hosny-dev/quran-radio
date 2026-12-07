@@ -17,7 +17,6 @@ export const stations: Station[] = [
     { key: "benghazi", name: "إذاعة المنير", place: "بنغازي", country: "ليبيا", kind: "station", url: "https://live.munir.ly/proxy/almunir/stream", art: "covers/benghazi.webp" },
     { key: "sanaa", name: "إذاعة القرآن الكريم", place: "صنعاء", country: "اليمن", kind: "station", url: "https://halo.streamerr.co/listen/quran_kareem/radio.mp3", art: "covers/sanaa.webp" },
     { key: "sudan", name: "إذاعة القرآن", place: "السودان", country: "السودان", kind: "station", url: "https://tijaniyyah.asuscomm.com:8000/stream/2/", art: "covers/sudan.webp" },
-    { key: "rabee", name: "ربيع القلوب", place: "الأردن", country: "الأردن", kind: "station", url: "https://radio-ssl.com:8006/stream", art: "covers/rabee.webp" },
 
     { key: "sunnah", name: "السنة النبوية", place: "المدينة المنورة", country: "السعودية", kind: "station", url: "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8", art: "covers/sunnah.png" },
     { key: "ramallah", name: "إذاعة القرآن الكريم", place: "رام الله", country: "فلسطين", kind: "station", url: "https://streamer.mada.ps:8204/quranfm", art: "covers/ramallah.png" },
@@ -26,7 +25,6 @@ export const stations: Station[] = [
     { key: "jordanquran", name: "إذاعة القرآن الكريم", place: "الأردن", country: "الأردن", kind: "station", url: "https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8", art: "covers/jordan.webp" },
     { key: "omanquran", name: "إذاعة القرآن الكريم", place: "عُمان", country: "عُمان", kind: "station", url: "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8", art: "covers/oman.webp" },
     { key: "ayat", name: "إذاعة آيات القرآن", place: "لبنان", country: "لبنان", kind: "station", url: "https://stream.zeno.fm/1fatuk10fkhvv", art: "covers/ayat.webp" },
-    { key: "adwaa", name: "إذاعة أضواء القرآن", place: "المغرب", country: "المغرب", kind: "station", url: "https://stream.zeno.fm/5bxh2nh0x1zuv", art: "covers/adwaa.webp" },
     { key: "nablus", name: "إذاعة القرآن الكريم", place: "نابلس", country: "فلسطين", kind: "station", url: "https://streaming.zaytonatube.com:8081/holyquran/holyquran/index.m3u8", art: "covers/nablus.webp" },
     { key: "hussary", name: "المصحف المرتل", place: "الحصري", country: "", kind: "tilawa", url: "https://qurango.net/radio/mahmoud_khalil_alhussary", art: "covers/hussary.webp" },
     { key: "abdulbasit", name: "عبد الباسط عبد الصمد", place: "تلاوات", country: "", kind: "tilawa", url: "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3", art: "covers/abdulbasit.webp" },
