@@ -1,0 +1,4 @@
+html, body { margin: 0; background: #0A0713; }
+body:has(.qr-app[data-theme="light"]) { background: #F2ECFF; }
+#root { display: flex; justify-content: center; padding: 10px; box-sizing: border-box; }
+.qr-app { width: 100%; }
