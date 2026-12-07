@@ -2,4 +2,6 @@
 var CSS="\n.qr-country{position:relative;overflow:hidden}\n.qr-flag{position:absolute;left:6px;top:6px;width:70px;height:47px;border-radius:10px;\nbackground-size:cover;background-position:center;pointer-events:none;opacity:.95;\n-webkit-mask-image:radial-gradient(115% 115% at 6% 10%,#000 0%,#000 34%,rgba(0,0,0,0) 74%);\nmask-image:radial-gradient(115% 115% at 6% 10%,#000 0%,#000 34%,rgba(0,0,0,0) 74%)}\n.qr-app[data-theme=light] .qr-flag{opacity:.82}\n";
 var s=document.createElement('style');s.textContent=CSS;document.head.appendChild(s);
 function paint(){var e=document.querySelectorAll('.qr-country');for(var i=0;i<e.length;i++){var t=e[i];if(t.dataset.flag)continue;var n=t.querySelector('.qr-country-name');if(!n)continue;var u=F[n.textContent.trim()];if(!u)continue;var f=document.createElement('i');f.className='qr-flag';f.style.backgroundImage='url('+u+')';t.appendChild(f);t.dataset.flag='1';}}
-paint();new MutationObserver(paint).observe(document.body,{childList:true,subtree:true});setInterval(paint,700);})();
+function start(){paint();try{new MutationObserver(paint).observe(document.body,{childList:true,subtree:true});}catch(e){}}
+setInterval(paint,700);
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();})();
