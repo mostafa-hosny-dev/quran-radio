@@ -17,5 +17,6 @@ if (cssFile) {
   html = html.replace(/<link rel="stylesheet"[^>]*>/, () => `<style>${css}</style>`);
 }
 html = html.replace(/<script type="module"[^>]*src="[^"]*"[^>]*><\/script>/, () => `<script type="module">${js}</script>`);
+html = html.replace('</head>', () => '    <link rel="manifest" href="manifest.json">\n    <link rel="apple-touch-icon" href="apple-touch-icon.png">\n  </head>');
 fs.writeFileSync('quran-radio.html', html);
 console.log('bytes', fs.statSync('quran-radio.html').size, 'css', !!cssFile, 'leftover', (html.match(/covers\//g) || []).length);
