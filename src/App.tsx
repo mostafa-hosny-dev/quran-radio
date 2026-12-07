@@ -77,6 +77,19 @@ const Wave = () => (
         <path d="M3 12h2M7 8v8M11 5v14M15 8v8M19 11v2" />
     </svg>
 );
+const GridIcon = () => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+        <rect x="4" y="4" width="7" height="7" rx="2" />
+        <rect x="13" y="4" width="7" height="7" rx="2" />
+        <rect x="4" y="13" width="7" height="7" rx="2" />
+        <rect x="13" y="13" width="7" height="7" rx="2" />
+    </svg>
+);
+const ListIcon = () => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+    </svg>
+);
 
 function useStored<T>(key: string, fallback: T, parse: (raw: string) => T): [T, (v: T) => void] {
     const [value, setValue] = useState<T>(() => {
@@ -131,6 +144,9 @@ export function App() {
     const [error, setError] = useState<string | null>(null);
     const [filter, setFilter] = useState<Filter>('all');
     const [country, setCountry] = useState<string | null>(null);
+    const [countryView, setCountryView] = useStored<'grid' | 'list'>('quran-radio-countries-view', 'grid', (raw) =>
+        JSON.parse(raw) === 'list' ? 'list' : 'grid'
+    );
     const [sleepMinutes, setSleepMinutes] = useState<number | null>(null);
     const [sleepLeft, setSleepLeft] = useState<number | null>(null);
 
@@ -449,11 +465,23 @@ export function App() {
 
     const Countries = (
         <div className="qr-countries">
-            <p className="qr-note">
-                {countryRows.length} دولة عربية و{stations.filter((s) => s.kind === 'station').length} إذاعة قرآنية، إضافة إلى{' '}
-                {stations.filter((s) => s.kind === 'tilawa').length} قناة تلاوات.
-            </p>
-            <div className="qr-country-grid">
+            <div className="qr-countries-head">
+                <p className="qr-note">
+                    {countryRows.length} دولة عربية و{stations.filter((s) => s.kind === 'station').length} إذاعة قرآنية، إضافة إلى{' '}
+                    {stations.filter((s) => s.kind === 'tilawa').length} قناة تلاوات.
+                </p>
+                <button
+                    type="button"
+                    className="qr-view-toggle"
+                    aria-pressed={countryView === 'list'}
+                    aria-label={countryView === 'list' ? 'عرض الدول كشبكة' : 'عرض الدول كقائمة'}
+                    onClick={() => setCountryView(countryView === 'list' ? 'grid' : 'list')}
+                >
+                    {countryView === 'list' ? <GridIcon /> : <ListIcon />}
+                    <span>{countryView === 'list' ? 'شبكة' : 'قائمة'}</span>
+                </button>
+            </div>
+            <div className={countryView === 'list' ? 'qr-country-grid is-list' : 'qr-country-grid'}>
                 {countryRows.map(([name, list]) => (
                     <Link
                         key={name}
