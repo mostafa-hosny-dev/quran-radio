@@ -15,8 +15,6 @@ export const stations: Station[] = [
     { key: "kuwait", name: "إذاعة القرآن الكريم", place: "الكويت", country: "الكويت", kind: "station", url: "https://radio.mp3islam.com/listen/quran_radio/radio.mp3", art: "covers/kuwait.webp" },
     { key: "tripoli", name: "إذاعة المنير", place: "طرابلس", country: "ليبيا", kind: "station", url: "https://live.munir.ly/proxy/almunirtip/stream", art: "covers/tripoli.webp" },
     { key: "benghazi", name: "إذاعة المنير", place: "بنغازي", country: "ليبيا", kind: "station", url: "https://live.munir.ly/proxy/almunir/stream", art: "covers/benghazi.webp" },
-    { key: "alseraj", name: "إذاعة السراج", place: "العراق", country: "العراق", kind: "station", url: "https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1", art: "covers/alseraj.webp" },
-    { key: "darusalam", name: "دار السلام", place: "العراق", country: "العراق", kind: "station", url: "https://streams.radio.co/s0975ec186/listen", art: "covers/darusalam.webp" },
     { key: "sanaa", name: "إذاعة القرآن الكريم", place: "صنعاء", country: "اليمن", kind: "station", url: "https://halo.streamerr.co/listen/quran_kareem/radio.mp3", art: "covers/sanaa.webp" },
     { key: "sudan", name: "إذاعة القرآن", place: "السودان", country: "السودان", kind: "station", url: "https://tijaniyyah.asuscomm.com:8000/stream/2/", art: "covers/sudan.webp" },
     { key: "rabee", name: "ربيع القلوب", place: "الأردن", country: "الأردن", kind: "station", url: "https://radio-ssl.com:8006/stream", art: "covers/rabee.webp" },
