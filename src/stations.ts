@@ -19,6 +19,8 @@ export const stations: Station[] = [
     { key: "sudan", name: "إذاعة القرآن", place: "السودان", country: "السودان", kind: "station", url: "https://tijaniyyah.asuscomm.com:8000/stream/2/", art: "covers/sudan.webp" },
     { key: "rabee", name: "ربيع القلوب", place: "الأردن", country: "الأردن", kind: "station", url: "https://radio-ssl.com:8006/stream", art: "covers/rabee.webp" },
 
+    { key: "sunnah", name: "السنة النبوية", place: "المدينة المنورة", country: "السعودية", kind: "station", url: "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8", art: "covers/sunnah.png" },
+    { key: "ramallah", name: "إذاعة القرآن الكريم", place: "رام الله", country: "فلسطين", kind: "station", url: "https://streamer.mada.ps:8204/quranfm", art: "covers/ramallah.png" },
     { key: "bahrain", name: "إذاعة القرآن الكريم", place: "البحرين", country: "البحرين", kind: "station", url: "https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8", art: "covers/bahrain.png" },
     { key: "qatar", name: "إذاعة القرآن الكريم", place: "قطر", country: "قطر", kind: "station", url: "https://live.kwikmotion.com/qmcquranradiolive/quranradio/playlist.m3u8", art: "covers/qatar.webp" },
     { key: "jordanquran", name: "إذاعة القرآن الكريم", place: "الأردن", country: "الأردن", kind: "station", url: "https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8", art: "covers/jordan.webp" },
