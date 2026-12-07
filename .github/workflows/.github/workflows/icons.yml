@@ -1,0 +1,33 @@
+name: Generate PNG icons
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install rsvg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
+
+      - name: Render icons from icon.svg
+        run: |
+          rsvg-convert -w 192 -h 192 icon.svg -o icon-192.png
+          rsvg-convert -w 512 -h 512 icon.svg -o icon-512.png
+          rsvg-convert -w 410 -h 410 icon.svg -o /tmp/mask.png
+          convert /tmp/mask.png -background '#0A0713' -gravity center -extent 512x512 icon-maskable-512.png
+          rsvg-convert -w 180 -h 180 icon.svg -o apple-touch-icon.png
+          ls -l icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png
+
+      - name: Commit icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png
+          git diff --staged --quiet || git commit -m "Add PNG app icons generated from icon.svg"
+          git push
