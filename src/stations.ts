@@ -20,6 +20,12 @@ export const stations: Station[] = [
     { key: "sanaa", name: "إذاعة القرآن الكريم", place: "صنعاء", country: "اليمن", kind: "station", url: "https://halo.streamerr.co/listen/quran_kareem/radio.mp3", art: "covers/sanaa.webp" },
     { key: "sudan", name: "إذاعة القرآن", place: "السودان", country: "السودان", kind: "station", url: "https://tijaniyyah.asuscomm.com:8000/stream/2/", art: "covers/sudan.webp" },
     { key: "rabee", name: "ربيع القلوب", place: "الأردن", country: "الأردن", kind: "station", url: "https://radio-ssl.com:8006/stream", art: "covers/rabee.webp" },
+
+    { key: "qatar", name: "إذاعة القرآن الكريم", place: "قطر", country: "قطر", kind: "station", url: "https://live.kwikmotion.com/qmcquranradiolive/quranradio/playlist.m3u8", art: "covers/qatar.webp" },
+    { key: "jordanquran", name: "إذاعة القرآن الكريم", place: "الأردن", country: "الأردن", kind: "station", url: "https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8", art: "covers/jordan.webp" },
+    { key: "omanquran", name: "إذاعة القرآن الكريم", place: "عُمان", country: "عُمان", kind: "station", url: "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8", art: "covers/oman.webp" },
+    { key: "ayat", name: "إذاعة آيات القرآن", place: "لبنان", country: "لبنان", kind: "station", url: "https://stream.zeno.fm/1fatuk10fkhvv", art: "covers/ayat.webp" },
+    { key: "adwaa", name: "إذاعة أضواء القرآن", place: "المغرب", country: "المغرب", kind: "station", url: "https://stream.zeno.fm/5bxh2nh0x1zuv", art: "covers/adwaa.webp" },
     { key: "hussary", name: "المصحف المرتل", place: "الحصري", country: "", kind: "tilawa", url: "https://qurango.net/radio/mahmoud_khalil_alhussary", art: "covers/hussary.webp" },
     { key: "abdulbasit", name: "عبد الباسط عبد الصمد", place: "تلاوات", country: "", kind: "tilawa", url: "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3", art: "covers/abdulbasit.webp" },
     { key: "minshawi", name: "محمد صديق المنشاوي", place: "تلاوات", country: "", kind: "tilawa", url: "https://radio.mp3islam.com/listen/minshawi/radio.mp3", art: "covers/minshawi.webp" },
