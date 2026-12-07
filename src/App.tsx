@@ -296,7 +296,10 @@ export function App() {
                 list.push(s);
                 map.set(s.country, list);
             });
-        return Array.from(map.entries()).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'ar'));
+        return Array.from(map.entries()).sort((a, b) => {
+            if (a[0] === 'مصر' || b[0] === 'مصر') return a[0] === 'مصر' ? -1 : 1;
+            return b[1].length - a[1].length || a[0].localeCompare(b[0], 'ar');
+        });
     }, []);
 
     const fmtSleep = (seconds: number) => {
